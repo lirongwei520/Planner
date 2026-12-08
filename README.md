@@ -168,6 +168,21 @@ Planer 的取舍很简单：
 
 ---
 
+
+---
+
+## 桌面版（Planner.exe）
+
+`launcher/` 里带一个 70 KB 的启动器，页面已内嵌：
+
+- 双击 `Planner.exe` → 解出页面 → 默认浏览器打开
+- 不需要联网，不带其他文件
+- 自己编译：进入 `launcher` 目录，运行 `build.bat`（用系统自带 csc.exe）
+
+如需直接下载，见仓库的 Releases 页面。
+
+---
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
